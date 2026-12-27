@@ -1,0 +1,775 @@
+{
+ "title": [
+  "Tus ojos ",
+  "TE ESCONDEN ALGO"
+ ],
+ "handle": "@hechodenada",
+ "voice": "gemini:Orus",
+ "rate": "+8%",
+ "style": "Lee únicamente el guion que sigue, literalmente, en español de México. Tono curioso y enérgico, ritmo ágil de video corto, frases encadenadas sin pausas largas y dicción clara; conserva cada palabra. No pronuncies estas instrucciones:",
+ "look": {
+  "set": "laboratorio",
+  "bg": "violet",
+  "wear": [
+   "monoculo"
+  ]
+ },
+ "thumb": {
+  "scene": 3,
+  "at": "c1+10"
+ },
+ "scenes": [
+  {
+   "vo": "Hay algo que nunca vas a ver en un espejo.",
+   "caps": [
+    [
+     "ALGO QUE *NUNCA VERÁS",
+     6
+    ],
+    [
+     "EN UN *ESPEJO",
+     4
+    ]
+   ],
+   "tail": 12,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "sorpresa",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "decidido",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 0,
+     "k": 0
+    }
+   ],
+   "sfx": [],
+   "start": 0,
+   "voEnd": 72,
+   "cues": [
+    {
+     "text": "ALGO QUE *NUNCA VERÁS",
+     "f": 5,
+     "w0": 0,
+     "n": 6
+    },
+    {
+     "text": "EN UN *ESPEJO",
+     "f": 51,
+     "w0": 6,
+     "n": 4
+    }
+   ],
+   "wav": "out/short106/vo_ad22f400.wav",
+   "words": [
+    [
+     5,
+     17
+    ],
+    [
+     17,
+     27
+    ],
+    [
+     27,
+     34
+    ],
+    [
+     34,
+     41
+    ],
+    [
+     41,
+     48
+    ],
+    [
+     48,
+     51
+    ],
+    [
+     51,
+     55
+    ],
+    [
+     55,
+     60
+    ],
+    [
+     60,
+     65
+    ],
+    [
+     65,
+     72
+    ]
+   ],
+   "dur": 84
+  },
+  {
+   "vo": "Acércate a uno. Mira tu ojo izquierdo. Ahora el derecho. Otra vez.",
+   "caps": [
+    [
+     "*ACÉRCATE",
+     3
+    ],
+    [
+     "MIRA TU OJO *IZQUIERDO",
+     4
+    ],
+    [
+     "AHORA EL *DERECHO",
+     3
+    ],
+    [
+     "*OTRA VEZ",
+     2
+    ]
+   ],
+   "tail": 50,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "decidido",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 1,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      },
+      {
+       "at": "c3",
+       "k": 3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     4,
+     0.1
+    ]
+   ],
+   "start": 84,
+   "voEnd": 127,
+   "cues": [
+    {
+     "text": "*ACÉRCATE",
+     "f": 5,
+     "w0": 0,
+     "n": 3
+    },
+    {
+     "text": "MIRA TU OJO *IZQUIERDO",
+     "f": 36,
+     "w0": 3,
+     "n": 4
+    },
+    {
+     "text": "AHORA EL *DERECHO",
+     "f": 79,
+     "w0": 7,
+     "n": 3
+    },
+    {
+     "text": "*OTRA VEZ",
+     "f": 111,
+     "w0": 10,
+     "n": 2
+    }
+   ],
+   "wav": "out/short106/vo_ad22f401.wav",
+   "words": [
+    [
+     5,
+     22
+    ],
+    [
+     22,
+     27
+    ],
+    [
+     27,
+     36
+    ],
+    [
+     36,
+     48
+    ],
+    [
+     48,
+     53
+    ],
+    [
+     53,
+     60
+    ],
+    [
+     60,
+     79
+    ],
+    [
+     79,
+     89
+    ],
+    [
+     89,
+     94
+    ],
+    [
+     94,
+     111
+    ],
+    [
+     111,
+     125
+    ],
+    [
+     125,
+     127
+    ]
+   ],
+   "dur": 177
+  },
+  {
+   "vo": "¿Los viste moverse? No. Parecen quietos.",
+   "caps": [
+    [
+     "¿LOS VISTE *MOVERSE?",
+     3
+    ],
+    [
+     "*NO",
+     1
+    ],
+    [
+     "PARECEN *QUIETOS",
+     2
+    ]
+   ],
+   "tail": 24,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "sorpresa",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 2,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "start": 261,
+   "voEnd": 84,
+   "cues": [
+    {
+     "text": "¿LOS VISTE *MOVERSE?",
+     "f": 5,
+     "w0": 0,
+     "n": 3
+    },
+    {
+     "text": "*NO",
+     "f": 51,
+     "w0": 3,
+     "n": 1
+    },
+    {
+     "text": "PARECEN *QUIETOS",
+     "f": 60,
+     "w0": 4,
+     "n": 2
+    }
+   ],
+   "wav": "out/short106/vo_ad22f402.wav",
+   "words": [
+    [
+     5,
+     19
+    ],
+    [
+     19,
+     29
+    ],
+    [
+     29,
+     51
+    ],
+    [
+     51,
+     60
+    ],
+    [
+     60,
+     77
+    ],
+    [
+     77,
+     84
+    ]
+   ],
+   "dur": 108
+  },
+  {
+   "vo": "Ahora hazlo grabándote con el celular, y mira el video.",
+   "caps": [
+    [
+     "*GRÁBATE CON EL CELULAR",
+     6
+    ],
+    [
+     "AQUÍ *SÍ SE MUEVEN",
+     4
+    ]
+   ],
+   "tail": 60,
+   "enter": "whip",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "idea",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 3,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "c1",
+     0.14
+    ]
+   ],
+   "start": 369,
+   "voEnd": 78,
+   "cues": [
+    {
+     "text": "*GRÁBATE CON EL CELULAR",
+     "f": 5,
+     "w0": 0,
+     "n": 6
+    },
+    {
+     "text": "AQUÍ *SÍ SE MUEVEN",
+     "f": 60,
+     "w0": 6,
+     "n": 4
+    }
+   ],
+   "wav": "out/short106/vo_ad22f403.wav",
+   "words": [
+    [
+     5,
+     12
+    ],
+    [
+     12,
+     24
+    ],
+    [
+     24,
+     43
+    ],
+    [
+     43,
+     46
+    ],
+    [
+     46,
+     48
+    ],
+    [
+     48,
+     60
+    ],
+    [
+     60,
+     63
+    ],
+    [
+     63,
+     72
+    ],
+    [
+     72,
+     77
+    ],
+    [
+     77,
+     78
+    ]
+   ],
+   "dur": 138
+  },
+  {
+   "vo": "Cada vez que tu ojo salta, tu cerebro te tapa ese instante. Si no, verías todo barrido.",
+   "caps": [
+    [
+     "CADA *SALTO DEL OJO",
+     6
+    ],
+    [
+     "TU CEREBRO LO *TAPA",
+     6
+    ],
+    [
+     "SI NO: TODO *BARRIDO",
+     5
+    ]
+   ],
+   "tail": 30,
+   "enter": "iris",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "idea",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 4,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "c2",
+     0.14
+    ]
+   ],
+   "start": 507,
+   "voEnd": 141,
+   "cues": [
+    {
+     "text": "CADA *SALTO DEL OJO",
+     "f": 5,
+     "w0": 0,
+     "n": 6
+    },
+    {
+     "text": "TU CEREBRO LO *TAPA",
+     "f": 55,
+     "w0": 6,
+     "n": 6
+    },
+    {
+     "text": "SI NO: TODO *BARRIDO",
+     "f": 103,
+     "w0": 12,
+     "n": 5
+    }
+   ],
+   "wav": "out/short106/vo_ad22f404.wav",
+   "words": [
+    [
+     5,
+     17
+    ],
+    [
+     17,
+     22
+    ],
+    [
+     22,
+     27
+    ],
+    [
+     27,
+     31
+    ],
+    [
+     31,
+     41
+    ],
+    [
+     41,
+     55
+    ],
+    [
+     55,
+     60
+    ],
+    [
+     60,
+     67
+    ],
+    [
+     67,
+     72
+    ],
+    [
+     72,
+     84
+    ],
+    [
+     84,
+     89
+    ],
+    [
+     89,
+     103
+    ],
+    [
+     103,
+     106
+    ],
+    [
+     106,
+     115
+    ],
+    [
+     115,
+     127
+    ],
+    [
+     127,
+     132
+    ],
+    [
+     132,
+     141
+    ]
+   ],
+   "dur": 171
+  },
+  {
+   "vo": "Pruébalo y dime: ¿los viste?",
+   "caps": [
+    [
+     "*PRUÉBALO",
+     3
+    ],
+    [
+     "¿LOS VISTE? *SÍ O NO",
+     2
+    ]
+   ],
+   "tail": 40,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "picaro",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 5,
+     "k": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     10,
+     0.12
+    ]
+   ],
+   "habla": true,
+   "start": 678,
+   "voEnd": 62,
+   "cues": [
+    {
+     "text": "*PRUÉBALO",
+     "f": 6,
+     "w0": 0,
+     "n": 3
+    },
+    {
+     "text": "¿LOS VISTE? *SÍ O NO",
+     "f": 39,
+     "w0": 3,
+     "n": 2
+    }
+   ],
+   "wav": "out/short106/vo_ad22f405.wav",
+   "words": [
+    [
+     6,
+     27
+    ],
+    [
+     27,
+     29
+    ],
+    [
+     29,
+     39
+    ],
+    [
+     39,
+     48
+    ],
+    [
+     48,
+     62
+    ]
+   ],
+   "dur": 102
+  }
+ ],
+ "lote": "2026-12-27",
+ "fuente": "Supresión sacádica: A Moment of Science (ipm.org), 'saccadic suppression'",
+ "id": "short106",
+ "fps": 30,
+ "total": 780
+}

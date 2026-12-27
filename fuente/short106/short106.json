@@ -1,0 +1,388 @@
+{
+ "title": [
+  "Tus ojos ",
+  "TE ESCONDEN ALGO"
+ ],
+ "handle": "@hechodenada",
+ "voice": "gemini:Orus",
+ "rate": "+8%",
+ "style": "Lee únicamente el guion que sigue, literalmente, en español de México. Tono curioso y enérgico, ritmo ágil de video corto, frases encadenadas sin pausas largas y dicción clara; conserva cada palabra. No pronuncies estas instrucciones:",
+ "look": {
+  "set": "laboratorio",
+  "bg": "violet",
+  "wear": [
+   "monoculo"
+  ]
+ },
+ "thumb": {
+  "scene": 3,
+  "at": "c1+10"
+ },
+ "scenes": [
+  {
+   "vo": "Hay algo que nunca vas a ver en un espejo.",
+   "caps": [
+    [
+     "ALGO QUE *NUNCA VERÁS",
+     6
+    ],
+    [
+     "EN UN *ESPEJO",
+     4
+    ]
+   ],
+   "tail": 12,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "sorpresa",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "decidido",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 0,
+     "k": 0
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Acércate a uno. Mira tu ojo izquierdo. Ahora el derecho. Otra vez.",
+   "caps": [
+    [
+     "*ACÉRCATE",
+     3
+    ],
+    [
+     "MIRA TU OJO *IZQUIERDO",
+     4
+    ],
+    [
+     "AHORA EL *DERECHO",
+     3
+    ],
+    [
+     "*OTRA VEZ",
+     2
+    ]
+   ],
+   "tail": 50,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "decidido",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 1,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      },
+      {
+       "at": "c3",
+       "k": 3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     4,
+     0.1
+    ]
+   ]
+  },
+  {
+   "vo": "¿Los viste moverse? No. Parecen quietos.",
+   "caps": [
+    [
+     "¿LOS VISTE *MOVERSE?",
+     3
+    ],
+    [
+     "*NO",
+     1
+    ],
+    [
+     "PARECEN *QUIETOS",
+     2
+    ]
+   ],
+   "tail": 24,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "sorpresa",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 2,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Ahora hazlo grabándote con el celular, y mira el video.",
+   "caps": [
+    [
+     "*GRÁBATE CON EL CELULAR",
+     6
+    ],
+    [
+     "AQUÍ *SÍ SE MUEVEN",
+     4
+    ]
+   ],
+   "tail": 60,
+   "enter": "whip",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "idea",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 3,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "c1",
+     0.14
+    ]
+   ]
+  },
+  {
+   "vo": "Cada vez que tu ojo salta, tu cerebro te tapa ese instante. Si no, verías todo barrido.",
+   "caps": [
+    [
+     "CADA *SALTO DEL OJO",
+     6
+    ],
+    [
+     "TU CEREBRO LO *TAPA",
+     6
+    ],
+    [
+     "SI NO: TODO *BARRIDO",
+     5
+    ]
+   ],
+   "tail": 30,
+   "enter": "iris",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "idea",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 4,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "c2",
+     0.14
+    ]
+   ]
+  },
+  {
+   "vo": "Pruébalo y dime: ¿los viste?",
+   "caps": [
+    [
+     "*PRUÉBALO",
+     3
+    ],
+    [
+     "¿LOS VISTE? *SÍ O NO",
+     2
+    ]
+   ],
+   "tail": 40,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "picaro",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espejo106",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 5,
+     "k": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     10,
+     0.12
+    ]
+   ],
+   "habla": true
+  }
+ ],
+ "lote": "2026-12-27",
+ "fuente": "Supresión sacádica: A Moment of Science (ipm.org), 'saccadic suppression'"
+}
