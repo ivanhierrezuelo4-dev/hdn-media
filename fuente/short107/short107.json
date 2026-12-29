@@ -1,0 +1,373 @@
+{
+ "title": [
+  "Vas a hacer ",
+  "CRECER A NODO"
+ ],
+ "handle": "@hechodenada",
+ "voice": "gemini:Orus",
+ "rate": "+8%",
+ "style": "Lee únicamente el guion que sigue, literalmente, en español de México. Tono curioso y enérgico, ritmo ágil de video corto, frases encadenadas sin pausas largas y dicción clara; conserva cada palabra. No pronuncies estas instrucciones:",
+ "look": {
+  "set": "celulas",
+  "bg": "rosa",
+  "wear": [
+   "mago"
+  ]
+ },
+ "thumb": {
+  "scene": 0,
+  "at": "c1+10"
+ },
+ "scenes": [
+  {
+   "vo": "Vas a hacer crecer a Nodo sin tocarlo. Mira fijo el punto del centro de esta espiral.",
+   "caps": [
+    [
+     "HAZ *CRECER A NODO",
+     8
+    ],
+    [
+     "MIRA EL *CENTRO",
+     9
+    ]
+   ],
+   "tail": 6,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "picaro",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "decidido",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espiral107",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 0,
+     "k": 0
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "No apartes los ojos. Uno, dos, tres, cuatro, cinco.",
+   "caps": [
+    [
+     "*NO APARTES LOS OJOS",
+     4
+    ],
+    [
+     "*AGUANTA",
+     5
+    ]
+   ],
+   "tail": 12,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espiral107",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 0,
+     "k": 0
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Seis, siete, ocho, nueve, diez.",
+   "caps": [
+    [
+     "*YA CASI",
+     4
+    ],
+    [
+     "*DIEZ",
+     1
+    ]
+   ],
+   "tail": 4,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "sorpresa",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espiral107",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 0,
+     "k": 0
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "¡Ahora mira a Nodo! ¿Lo ves crecer?",
+   "caps": [
+    [
+     "*MIRA A NODO",
+     4
+    ],
+    [
+     "¿LO VES *CRECER?",
+     3
+    ]
+   ],
+   "tail": 55,
+   "enter": "cut",
+   "freeze": true,
+   "nodo": [
+    {
+     "x": 540,
+     "y": 1190,
+     "s": 2.0,
+     "expr": "feliz",
+     "look": [
+      0,
+      0
+     ],
+     "point": 0,
+     "still": true
+    }
+   ],
+   "props": [],
+   "sfx": []
+  },
+  {
+   "vo": "Nodo no creció ni un píxel. Se llama posefecto de movimiento, o ilusión de la cascada.",
+   "caps": [
+    [
+     "NI UN *PÍXEL",
+     6
+    ],
+    [
+     "*ILUSIÓN DE LA CASCADA",
+     10
+    ]
+   ],
+   "tail": 10,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 540,
+     "y": 1190,
+     "s": 2.0,
+     "expr": "picaro",
+     "look": [
+      0,
+      0
+     ],
+     "point": 0
+    },
+    {
+     "at": 20,
+     "x": 320,
+     "s": 1.3,
+     "expr": "picaro",
+     "point": 1,
+     "aim": -10,
+     "tilt": 4,
+     "y": 1215
+    }
+   ],
+   "props": [
+    {
+     "t": "espiral107",
+     "x": 800,
+     "y": 880,
+     "s": 1,
+     "pop": true,
+     "at": 22,
+     "mode": 1,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     8,
+     0.16
+    ]
+   ]
+  },
+  {
+   "vo": "Las neuronas que veían la espiral cerrarse se cansan. Al mirar a Nodo, ganan las contrarias, y lo ves abrirse.",
+   "caps": [
+    [
+     "*ESAS NEURONAS SE CANSAN",
+     9
+    ],
+    [
+     "*GANAN LAS CONTRARIAS",
+     11
+    ]
+   ],
+   "tail": 10,
+   "enter": "whip",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "idea",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espiral105",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 5,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     14,
+     0.12
+    ]
+   ]
+  },
+  {
+   "vo": "¿Nodo creció? Comenta sí o no. Y si no lo viste, vuelve a empezar sin parpadear.",
+   "caps": [
+    [
+     "¿CRECIÓ? *SÍ O NO",
+     6
+    ],
+    [
+     "*VUELVE A EMPEZAR",
+     10
+    ]
+   ],
+   "tail": 18,
+   "enter": "cut",
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "picaro",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 25,
+     "expr": "picaro",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "espiral107",
+     "x": 540,
+     "y": 750,
+     "s": 1,
+     "pop": false,
+     "mode": 2,
+     "k": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     14,
+     0.12
+    ]
+   ],
+   "habla": true
+  }
+ ],
+ "lote": "2026-12-29"
+}
