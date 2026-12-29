@@ -1,0 +1,432 @@
+{
+ "title": [
+  "Cuenta los triángulos ",
+  "UNO NO EXISTE"
+ ],
+ "handle": "@hechodenada",
+ "voice": "gemini:Orus",
+ "rate": "+8%",
+ "style": "Lee únicamente el guion que sigue, literalmente, en español de México. Tono curioso y enérgico, ritmo ágil de video corto, frases encadenadas sin pausas largas y dicción clara; conserva cada palabra. No pronuncies estas instrucciones:",
+ "look": {
+  "set": "celulas",
+  "bg": "night",
+  "wear": [
+   "lentes"
+  ]
+ },
+ "thumb": {
+  "scene": 1,
+  "at": "c1+10"
+ },
+ "scenes": [
+  {
+   "vo": "¿Ves un triángulo blanco en el centro?",
+   "caps": [
+    [
+     "¿VES UN *TRIÁNGULO",
+     4
+    ],
+    [
+     "EN EL *CENTRO?",
+     3
+    ]
+   ],
+   "tail": 24,
+   "enter": "cut",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.07,
+     "cx": 540,
+     "cy": 800,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "kanizsa128",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 0,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Hasta parece más brillante que el fondo.",
+   "caps": [
+    [
+     "PARECE MÁS *BRILLANTE",
+     4
+    ],
+    [
+     "QUE EL *FONDO",
+     3
+    ]
+   ],
+   "tail": 14,
+   "enter": "whip",
+   "cam": [
+    {
+     "z": 1.08,
+     "cx": 500,
+     "cy": 820
+    },
+    {
+     "at": "c1",
+     "z": 1.0,
+     "cx": 560,
+     "cy": 860,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "kanizsa128",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 1,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Pero nadie lo dibujó. Mira: volteo las tres figuras y desaparece.",
+   "caps": [
+    [
+     "NADIE LO *DIBUJÓ",
+     4
+    ],
+    [
+     "VOLTEO Y *DESAPARECE",
+     7
+    ]
+   ],
+   "tail": 40,
+   "enter": "iris",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 900
+    },
+    {
+     "at": "c1",
+     "z": 1.1,
+     "cx": 540,
+     "cy": 780,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "sorpresa",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "sorpresa",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "kanizsa128",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 2,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Solo hay tres círculos mordidos. Tu cerebro completa los bordes que faltan.",
+   "caps": [
+    [
+     "TRES CÍRCULOS *MORDIDOS",
+     5
+    ],
+    [
+     "TU CEREBRO *COMPLETA",
+     7
+    ]
+   ],
+   "tail": 8,
+   "enter": "cut",
+   "cam": [
+    {
+     "z": 1.07,
+     "cx": 580,
+     "cy": 840
+    },
+    {
+     "at": "c1",
+     "z": 1.01,
+     "cx": 520,
+     "cy": 860,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "idea",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "kanizsa128",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 3,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "El italiano Gaetano Kanizsa lo hizo famoso en mil novecientos cincuenta y cinco.",
+   "caps": [
+    [
+     "GAETANO *KANIZSA",
+     7
+    ],
+    [
+     "EN *1955",
+     6
+    ]
+   ],
+   "tail": 8,
+   "enter": "whip",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.08,
+     "cx": 540,
+     "cy": 820,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "kanizsa128",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 4,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "¿Todavía lo ves? Comenta sí o no.",
+   "caps": [
+    [
+     "¿TODAVÍA LO *VES?",
+     3
+    ],
+    [
+     "*SÍ O NO",
+     4
+    ]
+   ],
+   "tail": 30,
+   "enter": "iris",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.07,
+     "cx": 540,
+     "cy": 800,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "picaro",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "picaro",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "kanizsa128",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 5,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "habla": true
+  }
+ ]
+}

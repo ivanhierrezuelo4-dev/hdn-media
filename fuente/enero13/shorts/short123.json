@@ -1,0 +1,432 @@
+{
+ "title": [
+  "Gira tu pie ",
+  "NO TE OBEDECE"
+ ],
+ "handle": "@hechodenada",
+ "voice": "gemini:Orus",
+ "rate": "+8%",
+ "style": "Lee únicamente el guion que sigue, literalmente, en español de México. Tono curioso y enérgico, ritmo ágil de video corto, frases encadenadas sin pausas largas y dicción clara; conserva cada palabra. No pronuncies estas instrucciones:",
+ "look": {
+  "set": "montanas",
+  "bg": "oro",
+  "wear": [
+   "lana"
+  ]
+ },
+ "thumb": {
+  "scene": 2,
+  "at": "c1+10"
+ },
+ "scenes": [
+  {
+   "vo": "Sentado, levanta tu pie derecho y gíralo como las agujas del reloj.",
+   "caps": [
+    [
+     "PIE *DERECHO ARRIBA",
+     5
+    ],
+    [
+     "GIRA COMO EL *RELOJ",
+     7
+    ]
+   ],
+   "tail": 30,
+   "enter": "cut",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.07,
+     "cx": 540,
+     "cy": 800,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "pie123",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 0,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Sin parar el pie, dibuja un seis en el aire con la mano derecha.",
+   "caps": [
+    [
+     "SIN *PARAR",
+     4
+    ],
+    [
+     "DIBUJA UN *SEIS",
+     10
+    ]
+   ],
+   "tail": 50,
+   "enter": "whip",
+   "cam": [
+    {
+     "z": 1.08,
+     "cx": 500,
+     "cy": 820
+    },
+    {
+     "at": "c1",
+     "z": 1.0,
+     "cx": 560,
+     "cy": 860,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "pie123",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 1,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "¿Tu pie cambió de dirección? A casi todos les pasa.",
+   "caps": [
+    [
+     "¿CAMBIÓ DE *LADO?",
+     5
+    ],
+    [
+     "A CASI *TODOS",
+     5
+    ]
+   ],
+   "tail": 16,
+   "enter": "iris",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 900
+    },
+    {
+     "at": "c1",
+     "z": 1.1,
+     "cx": 540,
+     "cy": 780,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "sorpresa",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "sorpresa",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "pie123",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 2,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Los dos están del mismo lado del cuerpo, y a tu cerebro le cuesta moverlos en sentidos opuestos.",
+   "caps": [
+    [
+     "MISMO *LADO",
+     8
+    ],
+    [
+     "CUESTA MOVERLOS *OPUESTOS",
+     10
+    ]
+   ],
+   "tail": 8,
+   "enter": "cut",
+   "cam": [
+    {
+     "z": 1.07,
+     "cx": 580,
+     "cy": 840
+    },
+    {
+     "at": "c1",
+     "z": 1.01,
+     "cx": 520,
+     "cy": 860,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "idea",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "pie123",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 3,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Ahora prueba con la mano izquierda: suele ser mucho más fácil.",
+   "caps": [
+    [
+     "CON LA MANO *IZQUIERDA",
+     6
+    ],
+    [
+     "ES MÁS *FÁCIL",
+     5
+    ]
+   ],
+   "tail": 8,
+   "enter": "whip",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.08,
+     "cx": 540,
+     "cy": 820,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "pie123",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 4,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "¿Te ganó el pie? Comenta sí o no.",
+   "caps": [
+    [
+     "¿TE GANÓ EL *PIE?",
+     4
+    ],
+    [
+     "*SÍ O NO",
+     4
+    ]
+   ],
+   "tail": 30,
+   "enter": "iris",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.07,
+     "cx": 540,
+     "cy": 800,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "picaro",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "picaro",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "pie123",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 5,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "habla": true
+  }
+ ]
+}

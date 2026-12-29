@@ -1,0 +1,446 @@
+{
+ "title": [
+  "Piensa un número ",
+  "YA SÉ EL FINAL"
+ ],
+ "handle": "@hechodenada",
+ "voice": "gemini:Orus",
+ "rate": "+8%",
+ "style": "Lee únicamente el guion que sigue, literalmente, en español de México. Tono curioso y enérgico, ritmo ágil de video corto, frases encadenadas sin pausas largas y dicción clara; conserva cada palabra. No pronuncies estas instrucciones:",
+ "look": {
+  "set": "ruinas",
+  "bg": "rosa",
+  "wear": [
+   "birrete"
+  ]
+ },
+ "thumb": {
+  "scene": 3,
+  "at": "c1+10"
+ },
+ "scenes": [
+  {
+   "vo": "Piensa un número del uno al diez. No lo digas.",
+   "caps": [
+    [
+     "UN NÚMERO DEL *1 AL 10",
+     7
+    ],
+    [
+     "NO LO *DIGAS",
+     3
+    ]
+   ],
+   "tail": 30,
+   "enter": "cut",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.07,
+     "cx": 540,
+     "cy": 800,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "numero125",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 0,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Multiplícalo por dos. Súmale ocho.",
+   "caps": [
+    [
+     "POR *DOS",
+     3
+    ],
+    [
+     "SUMA *OCHO",
+     2
+    ]
+   ],
+   "tail": 35,
+   "enter": "whip",
+   "cam": [
+    {
+     "z": 1.08,
+     "cx": 500,
+     "cy": 820
+    },
+    {
+     "at": "c1",
+     "z": 1.0,
+     "cx": 560,
+     "cy": 860,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "numero125",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 1,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Ahora divídelo entre dos y réstale el número que pensaste.",
+   "caps": [
+    [
+     "ENTRE *DOS",
+     4
+    ],
+    [
+     "RESTA EL *TUYO",
+     6
+    ]
+   ],
+   "tail": 45,
+   "enter": "iris",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 900
+    },
+    {
+     "at": "c1",
+     "z": 1.1,
+     "cx": 540,
+     "cy": 780,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "numero125",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 2,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Te quedó cuatro. ¿Verdad?",
+   "caps": [
+    [
+     "TE QUEDÓ *CUATRO",
+     3
+    ],
+    [
+     "¿*VERDAD?",
+     1
+    ]
+   ],
+   "tail": 24,
+   "enter": "cut",
+   "cam": [
+    {
+     "z": 1.07,
+     "cx": 580,
+     "cy": 840
+    },
+    {
+     "at": "c1",
+     "z": 1.01,
+     "cx": 520,
+     "cy": 860,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "sorpresa",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "sorpresa",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "numero125",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 3,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     4,
+     0.14
+    ]
+   ]
+  },
+  {
+   "vo": "No leí tu mente: al dividir, el ocho se vuelve cuatro, y tu número se va con la resta.",
+   "caps": [
+    [
+     "NO LEÍ TU *MENTE",
+     4
+    ],
+    [
+     "EL OCHO ES *CUATRO",
+     7
+    ],
+    [
+     "TU NÚMERO SE *VA",
+     8
+    ]
+   ],
+   "tail": 8,
+   "enter": "whip",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.08,
+     "cx": 540,
+     "cy": 820,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "idea",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "numero125",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 4,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Hazlo con alguien y comenta si cayó.",
+   "caps": [
+    [
+     "HAZLO CON *ALGUIEN",
+     3
+    ],
+    [
+     "¿*CAYÓ?",
+     4
+    ]
+   ],
+   "tail": 30,
+   "enter": "iris",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.07,
+     "cx": 540,
+     "cy": 800,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "picaro",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "picaro",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "numero125",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 5,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "habla": true
+  }
+ ]
+}
