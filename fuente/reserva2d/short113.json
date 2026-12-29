@@ -31,7 +31,7 @@
      3
     ]
    ],
-   "tail": 6,
+   "tail": 4,
    "enter": "cut",
    "cam": [
     {
@@ -103,7 +103,7 @@
      4
     ]
    ],
-   "tail": 30,
+   "tail": 4,
    "enter": "whip",
    "cam": [
     {
@@ -175,7 +175,7 @@
      2
     ]
    ],
-   "tail": 30,
+   "tail": 4,
    "enter": "iris",
    "cam": [
     {
@@ -262,7 +262,7 @@
      5
     ]
    ],
-   "tail": 8,
+   "tail": 4,
    "enter": "cut",
    "cam": [
     {
@@ -338,7 +338,7 @@
      4
     ]
    ],
-   "tail": 8,
+   "tail": 4,
    "enter": "whip",
    "cam": [
     {
@@ -406,7 +406,7 @@
      6
     ]
    ],
-   "tail": 8,
+   "tail": 4,
    "enter": "iris",
    "cam": [
     {
@@ -470,7 +470,7 @@
      3
     ]
    ],
-   "tail": 34,
+   "tail": 18,
    "enter": "cut",
    "cam": [
     {
