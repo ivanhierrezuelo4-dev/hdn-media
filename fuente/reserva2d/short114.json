@@ -1,0 +1,497 @@
+{
+ "title": [
+  "¿Cuál mesa ",
+  "ES MÁS LARGA?"
+ ],
+ "handle": "@hechodenada",
+ "voice": "gemini:Orus",
+ "rate": "+8%",
+ "style": "Lee únicamente el guion que sigue, literalmente, en español de México. Tono curioso y enérgico, ritmo ágil de video corto, frases encadenadas sin pausas largas y dicción clara; conserva cada palabra. No pronuncies estas instrucciones:",
+ "look": {
+  "set": "playa",
+  "bg": "warm",
+  "wear": [
+   "gorra"
+  ]
+ },
+ "thumb": {
+  "scene": 0,
+  "at": "c1+10"
+ },
+ "scenes": [
+  {
+   "vo": "¿Cuál mesa es más larga, la A o la B? Comenta antes de que te muestre.",
+   "caps": [
+    [
+     "¿CUÁL ES MÁS *LARGA?",
+     5
+    ],
+    [
+     "¿LA *A O LA B?",
+     5
+    ],
+    [
+     "COMENTA *ANTES",
+     6
+    ]
+   ],
+   "tail": 30,
+   "enter": "cut",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.07,
+     "cx": 540,
+     "cy": 800,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "mesa114",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 0,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Tomo la tabla de la A, la giro y la pongo encima de la B.",
+   "caps": [
+    [
+     "TOMO LA *TABLA A",
+     6
+    ],
+    [
+     "LA *GIRO",
+     2
+    ],
+    [
+     "Y LA PONGO *SOBRE B",
+     7
+    ]
+   ],
+   "tail": 30,
+   "enter": "whip",
+   "cam": [
+    {
+     "z": 1.08,
+     "cx": 500,
+     "cy": 820
+    },
+    {
+     "at": "c1",
+     "z": 1.0,
+     "cx": 560,
+     "cy": 860,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "mesa114",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 1,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "c1",
+     0.16
+    ],
+    [
+     "thump",
+     "c2+20",
+     0.3
+    ]
+   ]
+  },
+  {
+   "vo": "Es exactamente la misma. Mismo largo, mismo ancho.",
+   "caps": [
+    [
+     "ES LA *MISMA",
+     4
+    ],
+    [
+     "MISMO *LARGO",
+     2
+    ],
+    [
+     "MISMO *ANCHO",
+     2
+    ]
+   ],
+   "tail": 20,
+   "enter": "iris",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 900
+    },
+    {
+     "at": "c1",
+     "z": 1.1,
+     "cx": 540,
+     "cy": 780,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "sorpresa",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "sorpresa",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "mesa114",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 2,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     4,
+     0.14
+    ]
+   ]
+  },
+  {
+   "vo": "Tu cerebro ve una mesa en tres D y estira la que apunta hacia el fondo.",
+   "caps": [
+    [
+     "TU CEREBRO VE *3D",
+     8
+    ],
+    [
+     "Y *ESTIRA LA QUE",
+     4
+    ],
+    [
+     "VA HACIA EL *FONDO",
+     4
+    ]
+   ],
+   "tail": 8,
+   "enter": "cut",
+   "cam": [
+    {
+     "z": 1.07,
+     "cx": 580,
+     "cy": 840
+    },
+    {
+     "at": "c1",
+     "z": 1.01,
+     "cx": 520,
+     "cy": 860,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "idea",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "mesa114",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 3,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "La dibujó el psicólogo Roger Shepard, y lo peor: aunque ya lo sabes, la sigues viendo más larga.",
+   "caps": [
+    [
+     "LA DIBUJÓ *ROGER SHEPARD",
+     6
+    ],
+    [
+     "Y LO *PEOR:",
+     3
+    ],
+    [
+     "AUNQUE YA LO *SABES",
+     4
+    ],
+    [
+     "LA SIGUES VIENDO *LARGA",
+     5
+    ]
+   ],
+   "tail": 8,
+   "enter": "whip",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.08,
+     "cx": 540,
+     "cy": 820,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "mesa114",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 4,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      },
+      {
+       "at": "c3",
+       "k": 3
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Mírala otra vez. ¿Cuál habías dicho?",
+   "caps": [
+    [
+     "*MÍRALA OTRA VEZ",
+     3
+    ],
+    [
+     "¿CUÁL *DIJISTE?",
+     3
+    ]
+   ],
+   "tail": 34,
+   "enter": "iris",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.07,
+     "cx": 540,
+     "cy": 800,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "picaro",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "picaro",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "mesa114",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 5,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "habla": true
+  }
+ ]
+}

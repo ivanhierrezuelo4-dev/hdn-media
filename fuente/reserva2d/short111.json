@@ -1,0 +1,521 @@
+{
+ "title": [
+  "Di el color, ",
+  "NO LA PALABRA"
+ ],
+ "handle": "@hechodenada",
+ "voice": "gemini:Orus",
+ "rate": "+8%",
+ "style": "Lee únicamente el guion que sigue, literalmente, en español de México. Tono curioso y enérgico, ritmo ágil de video corto, frases encadenadas sin pausas largas y dicción clara; conserva cada palabra. No pronuncies estas instrucciones:",
+ "look": {
+  "set": "ruinas",
+  "bg": "oro",
+  "wear": [
+   "birrete"
+  ]
+ },
+ "thumb": {
+  "scene": 0,
+  "at": "c1+10"
+ },
+ "scenes": [
+  {
+   "vo": "Reto: di en voz alta el color de cada palabra, no lo que dice.",
+   "caps": [
+    [
+     "*RETO",
+     1
+    ],
+    [
+     "DI EL *COLOR",
+     9
+    ],
+    [
+     "NO LO QUE *DICE",
+     4
+    ]
+   ],
+   "tail": 8,
+   "enter": "cut",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.07,
+     "cx": 540,
+     "cy": 800,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "stroop111",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 0,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "¡Rápido!",
+   "caps": [
+    [
+     "¡*RÁPIDO!",
+     1
+    ]
+   ],
+   "tail": 42,
+   "enter": "whip",
+   "cam": [
+    {
+     "z": 1.08,
+     "cx": 500,
+     "cy": 820
+    },
+    {
+     "at": 20,
+     "z": 1.0,
+     "cx": 560,
+     "cy": 860,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "decidido",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "decidido",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "stroop111",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 1,
+     "k": 0,
+     "set": []
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     12,
+     0.2
+    ],
+    [
+     "tick",
+     19,
+     0.2
+    ],
+    [
+     "tick",
+     26,
+     0.2
+    ],
+    [
+     "tick",
+     33,
+     0.2
+    ],
+    [
+     "tick",
+     40,
+     0.2
+    ],
+    [
+     "tick",
+     47,
+     0.2
+    ],
+    [
+     "tick",
+     54,
+     0.2
+    ]
+   ]
+  },
+  {
+   "vo": "¿Te trabaste? Es normal. Leer ya es automático en tu cerebro, y la palabra se adelanta al color.",
+   "caps": [
+    [
+     "¿TE *TRABASTE?",
+     2
+    ],
+    [
+     "ES *NORMAL",
+     2
+    ],
+    [
+     "LEER ES *AUTOMÁTICO",
+     7
+    ],
+    [
+     "LA PALABRA SE *ADELANTA",
+     7
+    ]
+   ],
+   "tail": 8,
+   "enter": "iris",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 900
+    },
+    {
+     "at": "c1",
+     "z": 1.1,
+     "cx": 540,
+     "cy": 780,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "idea",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "stroop111",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 2,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      },
+      {
+       "at": "c3",
+       "k": 3
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "Se llama efecto Stroop. En mil novecientos treinta y cinco, John Ridley Stroop midió que sus voluntarios tardaban",
+   "caps": [
+    [
+     "EFECTO *STROOP",
+     4
+    ],
+    [
+     "EN *1935",
+     6
+    ],
+    [
+     "STROOP LO *MIDIÓ",
+     4
+    ],
+    [
+     "SUS VOLUNTARIOS",
+     4
+    ]
+   ],
+   "tail": 2,
+   "enter": "cut",
+   "cam": [
+    {
+     "z": 1.07,
+     "cx": 580,
+     "cy": 840
+    },
+    {
+     "at": "c1",
+     "z": 1.01,
+     "cx": 520,
+     "cy": 860,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "curioso",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "curioso",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "stroop111",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 3,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      },
+      {
+       "at": "c3",
+       "k": 3
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "vo": "unos cuarenta y siete segundos más en nombrar cien colores así que con simples cuadros de color.",
+   "caps": [
+    [
+     "*47 SEGUNDOS MÁS",
+     6
+    ],
+    [
+     "EN NOMBRAR *100 COLORES",
+     5
+    ],
+    [
+     "QUE CON SIMPLES *CUADROS",
+     6
+    ]
+   ],
+   "tail": 8,
+   "enter": "whip",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.08,
+     "cx": 540,
+     "cy": 820,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "sorpresa",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "sorpresa",
+     "point": 1,
+     "aim": -35,
+     "tilt": -5
+    }
+   ],
+   "props": [
+    {
+     "t": "stroop111",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 4,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     4,
+     0.14
+    ]
+   ]
+  },
+  {
+   "vo": "Intenta otra vez. ¿Cuántos fallaste? Comenta un número.",
+   "caps": [
+    [
+     "INTENTA *OTRA VEZ",
+     3
+    ],
+    [
+     "¿CUÁNTOS *FALLASTE?",
+     2
+    ],
+    [
+     "COMENTA UN *NÚMERO",
+     3
+    ]
+   ],
+   "tail": 40,
+   "enter": "iris",
+   "cam": [
+    {
+     "z": 1.0,
+     "cx": 540,
+     "cy": 860
+    },
+    {
+     "at": "c1",
+     "z": 1.07,
+     "cx": 540,
+     "cy": 800,
+     "damp": 30,
+     "stiff": 25
+    }
+   ],
+   "nodo": [
+    {
+     "x": 165,
+     "y": 1300,
+     "s": 0.6,
+     "expr": "picaro",
+     "look": [
+      0.7,
+      -0.6
+     ],
+     "point": 0
+    },
+    {
+     "at": 18,
+     "expr": "picaro",
+     "point": 1,
+     "aim": -35,
+     "tilt": 5
+    }
+   ],
+   "props": [
+    {
+     "t": "stroop111",
+     "x": 540,
+     "y": 780,
+     "s": 1,
+     "pop": false,
+     "mode": 5,
+     "k": 0,
+     "set": [
+      {
+       "at": "c1",
+       "k": 1
+      },
+      {
+       "at": "c2",
+       "k": 2
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "habla": true
+  }
+ ]
+}
