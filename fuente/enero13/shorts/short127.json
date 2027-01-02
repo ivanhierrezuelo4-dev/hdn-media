@@ -31,7 +31,7 @@
      7
     ]
    ],
-   "tail": 20,
+   "tail": 5,
    "enter": "cut",
    "cam": [
     {
@@ -99,7 +99,7 @@
      3
     ]
    ],
-   "tail": 20,
+   "tail": 5,
    "enter": "whip",
    "cam": [
     {
@@ -167,7 +167,7 @@
      7
     ]
    ],
-   "tail": 20,
+   "tail": 5,
    "enter": "iris",
    "cam": [
     {
@@ -235,7 +235,7 @@
      7
     ]
    ],
-   "tail": 8,
+   "tail": 5,
    "enter": "cut",
    "cam": [
     {
@@ -303,7 +303,7 @@
      8
     ]
    ],
-   "tail": 8,
+   "tail": 5,
    "enter": "whip",
    "cam": [
     {

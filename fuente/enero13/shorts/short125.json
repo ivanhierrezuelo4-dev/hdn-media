@@ -31,7 +31,7 @@
      3
     ]
    ],
-   "tail": 30,
+   "tail": 12,
    "enter": "cut",
    "cam": [
     {
@@ -99,7 +99,7 @@
      2
     ]
    ],
-   "tail": 35,
+   "tail": 12,
    "enter": "whip",
    "cam": [
     {
@@ -167,7 +167,7 @@
      6
     ]
    ],
-   "tail": 45,
+   "tail": 12,
    "enter": "iris",
    "cam": [
     {
@@ -235,7 +235,7 @@
      1
     ]
    ],
-   "tail": 24,
+   "tail": 12,
    "enter": "cut",
    "cam": [
     {
