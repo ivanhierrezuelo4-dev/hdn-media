@@ -292,15 +292,15 @@
    "sfx": []
   },
   {
-   "vo": "El italiano Gaetano Kanizsa lo hizo famoso en mil novecientos cincuenta y cinco.",
+   "vo": "En mil novecientos cincuenta y cinco, el italiano Gaetano Kanizsa lo hizo famoso.",
    "caps": [
-    [
-     "GAETANO *KANIZSA",
-     7
-    ],
     [
      "EN *1955",
      6
+    ],
+    [
+     "GAETANO *KANIZSA",
+     7
     ]
    ],
    "tail": 5,
